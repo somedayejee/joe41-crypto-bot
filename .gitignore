@@ -1,0 +1,17 @@
+# SENSITIVE FILES - NEVER UPLOAD
+.env
+openclaw.json
+*.json.bak
+config.json
+accounts.md
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Logs
+*.log
